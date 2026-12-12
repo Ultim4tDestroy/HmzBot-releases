@@ -1,1 +1,1 @@
-Installateurs et mises à jour de HamzaBot (aucun code source).
+Installateurs et mises à jour de HmzBot (aucun code source).
